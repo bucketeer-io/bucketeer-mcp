@@ -31,6 +31,8 @@ jobs:
     needs: [release_please]
     if: ${{ needs.release_please.outputs.release_created }}
     runs-on: ubuntu-latest
+    # Only main and v* tags can use it. npm accepts only this workflow and environment.
+    environment: production
     permissions:
       contents: read
       id-token: write
@@ -49,5 +51,3 @@ jobs:
         run: npm run build
       - name: Publish
         run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
