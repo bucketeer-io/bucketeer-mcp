@@ -1,5 +1,49 @@
 # Changelog
 
+## [1.0.4](https://github.com/bucketeer-io/bucketeer-mcp/compare/v1.0.3...v1.0.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* stop dotenv from printing to stdout ([#131](https://github.com/bucketeer-io/bucketeer-mcp/issues/131)) ([3f0b719](https://github.com/bucketeer-io/bucketeer-mcp/commit/3f0b7194148132b5019386b2c4f4f9b387c39ab0))
+
+
+### Miscellaneous
+
+* automerge Renovate patch and minor updates ([#118](https://github.com/bucketeer-io/bucketeer-mcp/issues/118)) ([065d3ea](https://github.com/bucketeer-io/bucketeer-mcp/commit/065d3ea1c188350e11bf7feea63756456e7b2d72))
+* **deps:** bump ajv from 8.17.1 to 8.18.0 ([#72](https://github.com/bucketeer-io/bucketeer-mcp/issues/72)) ([9a4da65](https://github.com/bucketeer-io/bucketeer-mcp/commit/9a4da65fef31ce26a504755af1f77684c1bdd743))
+* **deps:** bump hono from 4.11.9 to 4.12.3 ([#74](https://github.com/bucketeer-io/bucketeer-mcp/issues/74)) ([4c243f8](https://github.com/bucketeer-io/bucketeer-mcp/commit/4c243f8de133dfb7c3b493a75d11cee762dba2f3))
+* **deps:** bump qs from 6.14.1 to 6.15.0 ([#73](https://github.com/bucketeer-io/bucketeer-mcp/issues/73)) ([3cb80da](https://github.com/bucketeer-io/bucketeer-mcp/commit/3cb80dabcaba6378352a22316654cb7971166bb3))
+* **deps:** update actions/checkout action to v6.0.3 ([#102](https://github.com/bucketeer-io/bucketeer-mcp/issues/102)) ([532657d](https://github.com/bucketeer-io/bucketeer-mcp/commit/532657d794ae3ab001e9365d952957e45be2fee7))
+* **deps:** update dependency @biomejs/biome to v2.4.10 ([#88](https://github.com/bucketeer-io/bucketeer-mcp/issues/88)) ([3e24fcd](https://github.com/bucketeer-io/bucketeer-mcp/commit/3e24fcdf769b5522391e83dd2dca4a79b32d2c63))
+* **deps:** update dependency @biomejs/biome to v2.4.11 ([#90](https://github.com/bucketeer-io/bucketeer-mcp/issues/90)) ([d7c99ec](https://github.com/bucketeer-io/bucketeer-mcp/commit/d7c99ec88031483a6f66162154f7bc138fc2feeb))
+* **deps:** update dependency @biomejs/biome to v2.4.12 ([#93](https://github.com/bucketeer-io/bucketeer-mcp/issues/93)) ([9c50937](https://github.com/bucketeer-io/bucketeer-mcp/commit/9c50937befd2b8126a5842d41f29e6bf59f85224))
+* **deps:** update dependency @biomejs/biome to v2.4.13 ([#95](https://github.com/bucketeer-io/bucketeer-mcp/issues/95)) ([b0787d0](https://github.com/bucketeer-io/bucketeer-mcp/commit/b0787d06ccb125531d096502153cb327fca092f1))
+* **deps:** update dependency @biomejs/biome to v2.4.14 ([#98](https://github.com/bucketeer-io/bucketeer-mcp/issues/98)) ([4be12c6](https://github.com/bucketeer-io/bucketeer-mcp/commit/4be12c633176c7f1aeb035acd541c6a2b403ddeb))
+* **deps:** update dependency @biomejs/biome to v2.4.15 ([#99](https://github.com/bucketeer-io/bucketeer-mcp/issues/99)) ([925cc91](https://github.com/bucketeer-io/bucketeer-mcp/commit/925cc911c577ec8b4e5509e937c388f7ba490d87))
+* **deps:** update dependency @biomejs/biome to v2.4.16 ([#101](https://github.com/bucketeer-io/bucketeer-mcp/issues/101)) ([ed58c7d](https://github.com/bucketeer-io/bucketeer-mcp/commit/ed58c7d10fa92764b3b7c1e05e8747b81d7ca53a))
+* **deps:** update dependency @biomejs/biome to v2.4.5 ([#77](https://github.com/bucketeer-io/bucketeer-mcp/issues/77)) ([de0e38a](https://github.com/bucketeer-io/bucketeer-mcp/commit/de0e38a37a2afdb62a26195f4c1aa5753984d65f))
+* **deps:** update dependency @biomejs/biome to v2.4.6 ([#79](https://github.com/bucketeer-io/bucketeer-mcp/issues/79)) ([6882a1c](https://github.com/bucketeer-io/bucketeer-mcp/commit/6882a1cd98562077679979f25a330ee6b309dd07))
+* **deps:** update dependency @biomejs/biome to v2.4.7 ([#82](https://github.com/bucketeer-io/bucketeer-mcp/issues/82)) ([8dfb617](https://github.com/bucketeer-io/bucketeer-mcp/commit/8dfb617e061595125048738be05c7516fb9fe705))
+* **deps:** update dependency @biomejs/biome to v2.4.8 ([#83](https://github.com/bucketeer-io/bucketeer-mcp/issues/83)) ([86f0aea](https://github.com/bucketeer-io/bucketeer-mcp/commit/86f0aeaa36d4adafa65eaf3fca0e72a589e36ef1))
+* **deps:** update dependency @biomejs/biome to v2.4.9 ([#85](https://github.com/bucketeer-io/bucketeer-mcp/issues/85)) ([f66dc86](https://github.com/bucketeer-io/bucketeer-mcp/commit/f66dc86a46ad3a8ec8ca4f0a33a6ec03222efdad))
+* **deps:** update dependency @types/node to v24.11.2 ([#80](https://github.com/bucketeer-io/bucketeer-mcp/issues/80)) ([c97c9ea](https://github.com/bucketeer-io/bucketeer-mcp/commit/c97c9ea93ffa52df3408b8124a07d413324d9c6f))
+* **deps:** update googleapis/release-please-action action to v4.4.1 ([#92](https://github.com/bucketeer-io/bucketeer-mcp/issues/92)) ([03a95dd](https://github.com/bucketeer-io/bucketeer-mcp/commit/03a95ddccf1eee1e7a37d6c0e8ccbb41372f27be))
+* omit axios release notes from Renovate pull requests ([#111](https://github.com/bucketeer-io/bucketeer-mcp/issues/111)) ([9e3e198](https://github.com/bucketeer-io/bucketeer-mcp/commit/9e3e19877eef7b21ffa9ff4df8eb26d26290f496))
+* use build prefix for Renovate updates ([#117](https://github.com/bucketeer-io/bucketeer-mcp/issues/117)) ([d8f3895](https://github.com/bucketeer-io/bucketeer-mcp/commit/d8f38958dcb0288faaacd0235a505729c92c022f))
+
+
+### Reverts
+
+* undo accidental semantic-pull-request update ([#121](https://github.com/bucketeer-io/bucketeer-mcp/issues/121)) ([32abd8e](https://github.com/bucketeer-io/bucketeer-mcp/commit/32abd8e0d8573fb9719c22c026669255072a7c65))
+
+
+### Build System
+
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.4 ([#122](https://github.com/bucketeer-io/bucketeer-mcp/issues/122)) ([5b5b70c](https://github.com/bucketeer-io/bucketeer-mcp/commit/5b5b70c3b3785f210090c224095f0c4fcf83680c))
+* **deps:** update GitHub Actions and development packages ([#114](https://github.com/bucketeer-io/bucketeer-mcp/issues/114)) ([f2dce28](https://github.com/bucketeer-io/bucketeer-mcp/commit/f2dce28f6579fae016a1c659ba9ff15d775cf2a1))
+* **deps:** update production lockfile for security advisories ([#113](https://github.com/bucketeer-io/bucketeer-mcp/issues/113)) ([c87bd84](https://github.com/bucketeer-io/bucketeer-mcp/commit/c87bd8410e522ff532b25a11689248489ebceb57))
+
 ## [1.0.3](https://github.com/bucketeer-io/bucketeer-mcp/compare/v1.0.2...v1.0.3) (2026-03-02)
 
 
