@@ -2,7 +2,7 @@ import { config as dotenvConfig } from "dotenv";
 import { z } from "zod";
 
 // Load environment variables from .env file
-dotenvConfig();
+dotenvConfig({ quiet: true });
 
 // Configuration schema
 const ConfigSchema = z.object({
