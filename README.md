@@ -19,6 +19,7 @@ This MCP server provides tools for basic CRUD operations on Bucketeer feature fl
 ## Prerequisites
 
 - Node.js 18 or higher
+- pnpm 10 (only for local development)
 - A Bucketeer instance with API access
 - An API key with appropriate permissions (READ, WRITE, or ADMIN)
 
@@ -42,12 +43,12 @@ cd bucketeer-mcp
 
 2. Install dependencies
 ```bash
-npm install
+pnpm install
 ```
 
 3. Build the project
 ```bash
-npm run build
+pnpm build
 ```
 
 ## Usage
@@ -64,12 +65,12 @@ npx @bucketeer/mcp
 
 Start the MCP server
 ```bash
-npm start
+pnpm start
 ```
 
 For development with auto-reload
 ```bash
-npm run dev
+pnpm dev
 ```
 
 ### MCP Client Configuration
@@ -193,14 +194,14 @@ Note: This operation archives the flag rather than permanently deleting it. The 
 
 Run the linter
 ```bash
-npm run lint
+pnpm lint
 ```
 
 ### Building
 
 Build the TypeScript code
 ```bash
-npm run build
+pnpm build
 ```
 
 ## Contributing
