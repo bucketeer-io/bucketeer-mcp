@@ -16,6 +16,12 @@
       "automerge": true
     },
     {
+      "description": "TypeScript and Node.js types - ignore major updates",
+      "matchPackageNames": ["typescript", "@types/node"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
       "description": "Axios release notes include an advisory proof of concept that secret scanning flags.",
       "matchPackageNames": ["axios"],
       "fetchReleaseNotes": false
