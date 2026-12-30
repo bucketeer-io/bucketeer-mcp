@@ -6,6 +6,7 @@
   "platformAutomerge": true,
   "semanticCommits": "enabled",
   "commitMessagePrefix": "build(deps):",
+  "commitMessageAction": "bump",
   "major": {
     "automerge": false
   },
