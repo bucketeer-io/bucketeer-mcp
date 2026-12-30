@@ -12,6 +12,10 @@ jobs:
       pull-requests: write
     name: Release Please
     runs-on: ubuntu-latest
+    # The release bot key is only readable from main.
+    environment:
+      name: release-bot
+      deployment: false
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
     steps:
