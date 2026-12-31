@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.0.5](https://github.com/bucketeer-io/bucketeer-mcp/compare/v1.0.4...v1.0.5) (2026-12-31)
+
+
+### Build System
+
+* **deps:** bump amannn/action-semantic-pull-request action to v6.1.5 ([#133](https://github.com/bucketeer-io/bucketeer-mcp/issues/133)) ([62e0209](https://github.com/bucketeer-io/bucketeer-mcp/commit/62e0209fa76a6b1f3d7480c8ff4c06dfb25b0871))
+* **deps:** bump dependency @biomejs/biome to v2.6.12 ([#103](https://github.com/bucketeer-io/bucketeer-mcp/issues/103)) ([8ba328b](https://github.com/bucketeer-io/bucketeer-mcp/commit/8ba328ba19a06b4d237b5a598c153317b310a6c9))
+* **deps:** bump dependency axios to v1.23.0 ([#124](https://github.com/bucketeer-io/bucketeer-mcp/issues/124)) ([3668540](https://github.com/bucketeer-io/bucketeer-mcp/commit/3668540df6ee57d9abbe391e5f8aab7b59467ce8))
+* **deps:** bump dependency tsx to v4.23.18 ([#134](https://github.com/bucketeer-io/bucketeer-mcp/issues/134)) ([d8c4f20](https://github.com/bucketeer-io/bucketeer-mcp/commit/d8c4f2091682c74c8062efd0f077a923e52337cd))
+* **deps:** bump pnpm to v10.34.10 ([#138](https://github.com/bucketeer-io/bucketeer-mcp/issues/138)) ([3d38389](https://github.com/bucketeer-io/bucketeer-mcp/commit/3d38389f9b965ac7b2e2a17ddd9938343e902582))
+* **deps:** bump pnpm to v10.34.11 ([#144](https://github.com/bucketeer-io/bucketeer-mcp/issues/144)) ([b9eb85c](https://github.com/bucketeer-io/bucketeer-mcp/commit/b9eb85c8368a4c31d509fa8f2c8769deb8524b57))
+* **deps:** bump pnpm/action-setup action to v6.1.1 ([#139](https://github.com/bucketeer-io/bucketeer-mcp/issues/139)) ([8391bfb](https://github.com/bucketeer-io/bucketeer-mcp/commit/8391bfb62810be427478cd9d7860f6e82a812b93))
+* migrate from npm to pnpm ([#136](https://github.com/bucketeer-io/bucketeer-mcp/issues/136)) ([c7ff480](https://github.com/bucketeer-io/bucketeer-mcp/commit/c7ff480022cc7c324173eeca35fa15827db0bc8a))
+
 ## [1.0.4](https://github.com/bucketeer-io/bucketeer-mcp/compare/v1.0.3...v1.0.4) (2026-12-26)
 
 
